@@ -678,7 +678,7 @@ class _CraftState extends State<_Craft> {
     builder: (context, constraints) {
       final openWidth = constraints.maxWidth - _spine * (strengths.length - 1);
       return SizedBox(
-        height: 440,
+        height: 490,
         // Clipped, because widths animate and can briefly add up to more.
         child: ClipRect(
           child: OverflowBox(
@@ -692,7 +692,7 @@ class _CraftState extends State<_Craft> {
                     duration: const Duration(milliseconds: 450),
                     curve: Curves.easeInOutCubic,
                     width: i == _open ? openWidth : _spine,
-                    height: 440,
+                    height: 490,
                     clipBehavior: Clip.hardEdge,
                     decoration: BoxDecoration(
                       color: _color(i),

@@ -46,7 +46,8 @@ const List<Strength> strengths = [
     'Plug It In.',
     'Firebase, Stripe, Twilio and Braze sit behind standard internal '
         'wrappers. That cut integration time on new projects by about 60%. '
-        'I also built live status tracking in the iPhone Dynamic Island.',
+        'I also built live order tracking in Android notifications, with '
+        'Dynamic Island code for iPhone.',
     Icons.power_outlined,
   ),
   Strength(

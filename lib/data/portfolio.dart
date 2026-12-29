@@ -222,15 +222,15 @@ const List<Project> projects = [
     category: 'Food Ordering  /  Sole Developer',
     image: 'assets/images/mugs_side_bw_w1080.jpg',
     summary:
-        'A scalable food ordering platform with real-time order tracking and '
-        'secure payments.',
+        'A food ordering app with restaurant search, cart, checkout and live '
+        'order tracking.',
     details: [
-      'Real-time order tracking',
-      'Live menu management',
-      'Secure payments with Google Pay',
-      'Push notifications on a Firebase backend',
+      'Live order tracking in the app and in an Android live notification',
+      'Dynamic Island and lock screen design for iPhone, in code',
+      'Restaurant search, categories, cart and order history',
+      'English, Hindi, Tamil and Telugu, with light and dark themes',
     ],
-    stack: ['Flutter', 'Firebase', 'Provider', 'Google Pay'],
+    stack: ['Flutter', 'BLoC', 'Firebase', 'go_router', 'Live Activities'],
     links: [
       SiteLink(
         'Play Store',
