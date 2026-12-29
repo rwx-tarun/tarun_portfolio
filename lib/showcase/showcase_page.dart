@@ -299,6 +299,11 @@ class _HeroState extends State<_Hero> {
               outlined: true,
               onPressed: () => openLink(context, 'mailto:$ownerEmail'),
             ),
+            ShowcaseButton(
+              text: 'Resume',
+              outlined: true,
+              onPressed: () => openLink(context, resumeUrl),
+            ),
           ],
         ),
       ],

@@ -42,6 +42,10 @@ const String ownerRole = 'Senior Mobile Engineer';
 const String ownerLocation = 'Bangalore, India';
 const String ownerEmail = 'tarun6937@gmail.com';
 
+/// The document must be shared as "Anyone with the link" for visitors to see it.
+const String resumeUrl =
+    'https://docs.google.com/document/d/112laVMTwLXf3oiCixf6zcUCtNF7OzXCl/preview';
+
 const String heroImage = 'assets/images/paper_flower_overhead_bw_w1080.jpg';
 
 const String ownerSummary =
@@ -80,6 +84,7 @@ const String availability =
 
 const List<SiteLink> contactLinks = [
   SiteLink('Email', 'mailto:$ownerEmail'),
+  SiteLink('Resume', resumeUrl),
   SiteLink('LinkedIn', 'https://www.linkedin.com/in/tarun-singh-41b89b131/'),
   SiteLink('GitHub', 'https://github.com/rwx-tarun/'),
   SiteLink('LeetCode', 'https://leetcode.com/u/wakeuptarun/'),
